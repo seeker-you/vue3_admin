@@ -1,0 +1,34 @@
+{
+  "extends": [
+    "stylelint-config-standard",
+    "stylelint-config-standard-vue"
+  ],
+  "plugins": ["stylelint-order"],
+  "rules": {
+    "order/properties-order": [
+      "position",
+      "top",
+      "right",
+      "bottom",
+      "left",
+      "display",
+      "width",
+      "height",
+      "margin",
+      "padding",
+      "color",
+      "font-size",
+      "background"
+    ],
+    "selector-class-pattern": null,
+    "no-empty-source": null,
+    "declaration-empty-line-before": "never",
+    "max-empty-lines": 1
+  },
+  "overrides": [
+    {
+      "files": ["**/*.vue"],
+      "customSyntax": "postcss-html"
+    }
+  ]
+}
