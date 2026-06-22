@@ -11,12 +11,15 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "lint:style": "stylelint ./**/*.{css,scss,vue}",
-    "lint:style:fix": "stylelint ./**/*.{css,scss,vue} --fix"
+    "lint:style:fix": "stylelint ./**/*.{css,scss,vue} --fix",
+    "prepare": "husky install"
   },
   "dependencies": {
     "vue": "^3.5.34"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.0.2",
+    "@commitlint/config-conventional": "^21.0.2",
     "@types/node": "^24.12.3",
     "@vitejs/plugin-vue": "^6.0.6",
     "@vue/tsconfig": "^0.9.1",
@@ -31,5 +34,16 @@
     "typescript": "~6.0.2",
     "vite": "^8.0.12",
     "vue-tsc": "^3.2.8"
+  },
+    "lint-staged": {
+    "*.{js,ts,vue}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,scss,vue}": [
+      "stylelint --fix",
+      "prettier --write"
+    ]
   }
+  
 }
