@@ -1,5 +1,5 @@
 {
-   "preinstall": "node -e \"if(process.env.npm_execpath.indexOf('npm') === -1) throw new Error('❌ 本项目仅允许使用 npm，禁止 pnpm / yarn！')\"",
+  "preinstall": "node -e \"if(process.env.npm_execpath.indexOf('npm') === -1) throw new Error('❌ 本项目仅允许使用 npm，禁止 pnpm / yarn！')\"",
   "name": "sgk_project",
   "private": true,
   "version": "0.0.0",
@@ -36,7 +36,7 @@
     "vite": "^8.0.12",
     "vue-tsc": "^3.2.8"
   },
-    "lint-staged": {
+  "lint-staged": {
     "*.{js,ts,vue}": [
       "eslint --fix",
       "prettier --write"
@@ -46,5 +46,4 @@
       "prettier --write"
     ]
   }
-  
 }
